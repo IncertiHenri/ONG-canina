@@ -2,7 +2,7 @@ document.getElementById("formularioAdocao").addEventListener("submit", function(
 
     let nome = document.getElementById("nome").value;
     if(nome.length < 3) return alert("Insira um nome válido");
-    
+
     let email = document.getElementById("email").value;
 
     let tel = document.getElementById("tel").value;
@@ -13,7 +13,27 @@ document.getElementById("formularioAdocao").addEventListener("submit", function(
 
     let idade = document.getElementById("idade").value;
     if(idade < 18) return alert("A sua idade não é válida para a adoção!");
-    
-    let quintal = document.querySelector('input[name="quintal"]:checked');
 
+    let cidade = document.getElementById("cidade").value;
+    if(!moradia) return alert("Insira uma cidade válida!");
+
+    let moradia = document.querySelector('select[name="moradia"]');
+    if(!moradia) return alert("Insira uma opção válida!");
+
+    let quintal = document.querySelector('input[name="quintal"]:checked');
+    if(!quintal) return alert("Insira uma opção válida!");
+    if(quintal.value === "nao") return alert("Para adotar um animal é obrigatório ter um quintal!");
+
+    let pet = document.querySelector('input[name="pet"]:checked');
+    if(pet === "") return alert("Insira uma opção válida!");
+    if(pet.value === "nao") return alert("Caso seja necessário, você pode solicitar o acompanhamento para o cuidado do animal!");
+
+    let horas = parseInt(document.getElementById("horas").value);
+    if(isNaN(horas)) return alert("Insira um valor válido!");
+
+    let motivo = document.getElementById("moradia").value;
+    if(motivo < 10) return alert("Insira uma justificativa maior!");
+
+    let termo = document.querySelector('input[name="termo"]:checked');
+    if(!termo) return alert("É necessário aceitar os termos de responsabilidade!");
 })
