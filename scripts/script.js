@@ -66,3 +66,41 @@ document.getElementById("moradia").addEventListener("change", function(e) {
     }
 
 });
+
+document.getElementById("horas").addEventListener("input", function(e) {
+
+    let horas = Number(this.value);
+    let campo = document.getElementById("campoHoras");
+
+    if (horas > 8) {
+        campo.innerHTML = `
+        <br>
+            <label>Por que o animal ficará tanto tempo sozinho?</label><br>
+            <textarea id="justificativa"></textarea>
+        `;
+    } else {
+        campo.innerHTML = "";
+    }
+});
+
+document.getElementById("CPF").addEventListener("input", function(e) {
+
+    let CPFs = [
+    "12345678901",
+    "98765432100",
+    "11122233344",
+    "55566677788",
+    "00011122233",
+    "24681357902",
+    "13579246801",
+    "99988877766",
+    "10101010101",
+    "20202020202"
+];
+    let cpfDigitado = document.getElementById("CPF").value;
+
+if (CPFs.includes(cpfDigitado)){
+    event.preventDefault(); 
+    return alert("o CPF já foi cadastrado, insira outro!");
+}
+});
