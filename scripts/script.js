@@ -14,7 +14,7 @@ document.getElementById("formularioAdocao").addEventListener("submit", function(
 
     let idade = document.getElementById("idade").value;
     if(idade < 18) {
-        event.preventDefault(); 
+        e.preventDefault(); 
         return alert("A sua idade não é válida para a adoção!");
     } 
 
@@ -35,26 +35,32 @@ document.getElementById("formularioAdocao").addEventListener("submit", function(
     if(isNaN(horas)) return alert("Insira um valor válido!");
 
     let motivo = document.getElementById("motivo").value;
-    if(motivo < 10) return alert("Insira uma justificativa maior!");
+    if(motivo.length < 10) return alert("Insira uma justificativa maior!");
 
     let termo = document.querySelector('input[name="termo"]:checked');
     if(!termo) {
-        event.preventDefault(); 
+        e.preventDefault(); 
         return alert("Aceite os termos para enviar o formulário"); 
+    }
+    if(moradia === "apartamento" && quintal.value === "sim"){
+        return alert("As informações não condizem, se você tem apartamento não é possível ter quintal.");
+    }
+    if(motivo.includes("não tenho condição financeira") || motivo.includes("resolvi adotar hoje")){
+        return alert("Revise e pense muito bem antes de adotar, isso pode ser prejudicial para você e para o animal!");
     }
 });
 
 document.getElementById("moradia").addEventListener("change", function(e) {
 
    
-    if (moradia.value === "apartamento") {
+    if (this.value === "apartamento") {
         aceitaPet.innerHTML = `
             <br>
             <label for="aceitaPet"> O apartamento aceita pets? </label><br>
             <input type="radio" name="aceitaPet" value="sim"> Sim
             <input type="radio" name="aceitaPet" value="nao"> Não
         `;
-    } else if(moradia.value === "casa"){
+    } else if(this.value === "casa"){
         aceitaPet.innerHTML = `
             <br>
             <label for="aceitaPet"> O quintal da sua casa é seguro? </label><br>
@@ -97,10 +103,10 @@ document.getElementById("CPF").addEventListener("input", function(e) {
     "10101010101",
     "20202020202"
 ];
-    let cpfDigitado = document.getElementById("CPF").value;
+    let cpfDigitado = document.getElementById("CPF").value.replace(/\D/g, "");
 
 if (CPFs.includes(cpfDigitado)){
-    event.preventDefault(); 
+    e.preventDefault(); 
     return alert("o CPF já foi cadastrado, insira outro!");
 }
 });
