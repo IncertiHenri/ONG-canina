@@ -4,6 +4,7 @@ document.getElementById("formularioAdocao").addEventListener("submit", function(
     if(nome.length < 3) return alert("Insira um nome válido");
 
     let email = document.getElementById("email").value;
+    if (!email.includes("@")) return alert("Insira um email válido!");
 
     let tel = document.getElementById("tel").value;
     if(tel.length < 8) return alert("Insira um telefone válido");
