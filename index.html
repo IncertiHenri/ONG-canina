@@ -3,8 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>ONG de proteção animal</title>
 </head>
+
+<header>
+<h1>Formulário de adoção caninca - ONG</h1>
+</header>
 
 <body>
     <form id="formularioAdocao">
@@ -12,32 +17,32 @@
         <label for="nome">Insira seu nome:</label>
         <input type="text" id="nome" placeholder="nome">
 
-        <br> <br>
+        <br> 
 
         <label for="email">Insira seu E-mail:</label>
         <input type="email" id="email" placeholder="E-mail">
 
-        <br> <br>
+        <br> 
 
         <label for="tel">Insira seu telefone:</label>
         <input type="tel" id="tel" placeholder="telefone">
 
-        <br> <br>
+        <br> 
 
         <label for="CPF">Insira seu CPF:</label>
         <input type="text" id="CPF" placeholder="CPF">
 
-        <br> <br>
+        <br> 
 
         <label for="idade">Insira sua idade:</label>
         <input type="number" id="idade" placeholder="idade">
 
-        <br> <br>
+        <br> 
 
         <label for="cidade">Insira sua cidade:</label>
         <input type="text" id="cidade" placeholder="cidade">
 
-        <br> <br>
+        <br> 
 
         <label for="moradia">Escolha o tipo de moradia:</label>
         <select name="moradia" id="moradia">
@@ -48,36 +53,36 @@
 
         <div id="aceitaPet"></div>
 
-        <br>
+        
 
         <label for="quintal">Você possui quintal?</label>
         <input type="radio" name="quintal" value="sim">Sim
         <input type="radio" name="quintal" value="nao">Não
 
-        <br> <br>
+        <br> 
 
         <label for="pet">Você já teve pet?</label>
         <input type="radio" name="pet" value="sim">Sim
         <input type="radio" name="pet" value="nao">Não
 
-        <br> <br>
+        <br> 
 
         <label for="horas">Insira a quantidade de horas que o animal ficará sozinho:</label>
         <input type="number" id="horas" placeholder="horas">
 
         <div id="campoJustificativa"></div>
 
-        <br>
+    
 
         <label for="motivo">Informe o motivo da adoção:</label>
         <textarea name="motivo" id="motivo" placeholder="motivo"></textarea>
 
-        <br> <br>
+        <br> 
 
         <label for="termo">Aceita os termos de responsabilidade?</label>
         <input type="checkbox" name="termo" value="sim">Sim
         
-        <br> <br>
+        <br>
 
         <button type="submit">Enviar</button>
     </form>

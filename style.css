@@ -1,0 +1,50 @@
+header{
+    background-color: rgb(255, 195, 116);
+    padding: 10px;
+    margin-bottom: 50px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    width: 100%;
+    margin-top: 109px;
+}
+
+body{
+    background-image: url(Assets/cachorros.webp);
+    display: flex;              
+    justify-content: center;   
+    align-items: center;        
+    height: 100vh;              
+    margin: 0;
+    flex-direction: column; 
+
+}
+
+#formularioAdocao{
+    padding: 20px;
+    margin: 5px;
+    background-color: rgb(254, 255, 233);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+    display: inline-grid;
+    border-radius: 10px;
+}
+
+button{
+    background-color: rgb(255, 244, 207);
+    border: 2px solid rgb(255, 220, 174);
+}
+
+input{
+    border: 2px solid rgb(255, 220, 174);
+}
+
+textarea {
+    border: 2px solid rgb(255, 220, 174);
+}
+
+select {
+    border: 2px solid rgb(255, 220, 174);
+}
